@@ -1,0 +1,279 @@
+/* ====== Global Reset & Theme ====== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Inter", "Segoe UI", Roboto, sans-serif;
+  background-color: #f4f6f9;
+  color: #1e293b;
+  line-height: 1.5;
+}
+
+/* ====== App Container ====== */
+.app-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* ====== Headings ====== */
+.app-title {
+  text-align: center;
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: #1e3a8a;
+  margin-bottom: 20px;
+  letter-spacing: -0.5px;
+}
+
+.subtitle {
+  text-align: center;
+  font-size: 1rem;
+  margin-bottom: 25px;
+  color: #64748b;
+}
+
+/* ====== Search Bar ====== */
+.search-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  padding: 15px;
+  margin-bottom: 20px;
+}
+
+.search-input {
+  flex: 1;
+  min-width: 220px;
+  padding: 12px 14px;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+  font-size: 1rem;
+  outline: none;
+  transition: border 0.2s ease;
+}
+
+.search-input:focus {
+  border-color: #2563eb;
+}
+
+.search-button {
+  background-color: #2563eb;
+  color: white;
+  font-size: 1rem;
+  padding: 12px 20px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background 0.2s ease, transform 0.1s ease;
+}
+
+.search-button:hover {
+  background-color: #1e40af;
+  transform: translateY(-1px);
+}
+
+/* ====== Book Grid & Cards ====== */
+.book-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 20px;
+}
+
+.book-card {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.05);
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.book-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.1);
+}
+
+.book-cover {
+  width: 120px;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 6px;
+  margin-bottom: 10px;
+}
+
+.book-title {
+  font-weight: 600;
+  font-size: 1rem;
+  text-align: center;
+  margin-bottom: 4px;
+}
+
+.book-author {
+  font-size: 0.9rem;
+  color: #475569;
+  text-align: center;
+}
+
+.book-year {
+  font-size: 0.8rem;
+  color: #64748b;
+  text-align: center;
+}
+
+/* ====== Genre Row (Netflix-Style) ====== */
+.genre-row {
+  margin-bottom: 30px;
+}
+
+.genre-title {
+  font-size: 1.3rem;
+  margin-left: 5px;
+  margin-bottom: 10px;
+  font-weight: 600;
+  color: #1e293b;
+}
+
+.book-carousel {
+  display: flex;
+  gap: 10px;
+  overflow-x: auto;
+  padding-bottom: 10px;
+  scroll-behavior: smooth;
+}
+
+.book-carousel::-webkit-scrollbar {
+  display: none;
+}
+
+.book-item {
+  min-width: 140px;
+  text-align: center;
+  cursor: pointer;
+  transition: transform 0.3s ease-in-out;
+}
+
+.book-item:hover {
+  transform: scale(1.05);
+}
+
+.book-poster {
+  width: 140px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 8px;
+  box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+.book-name {
+  font-size: 0.85rem;
+  margin-top: 5px;
+  color: #334155;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* ====== Reviews ====== */
+.review-btn {
+  margin-top: 0.5rem;
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: background 0.3s ease-in-out;
+}
+
+.review-btn:hover {
+  background: #1e40af;
+}
+
+.reviews {
+  margin-top: 0.5rem;
+  background: #f9fafb;
+  border-radius: 10px;
+  padding: 10px;
+  border: 1px solid #e2e8f0;
+}
+
+.review {
+  font-size: 0.9rem;
+  margin-bottom: 5px;
+  border-bottom: 1px solid #e5e7eb;
+  padding-bottom: 5px;
+}
+
+/* ====== Pagination ====== */
+.pagination-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  margin: 30px 0;
+}
+
+.pagination-button {
+  background-color: #2563eb;
+  color: white;
+  font-size: 0.95rem;
+  padding: 8px 16px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.pagination-button:hover:not(:disabled) {
+  background-color: #1e40af;
+}
+
+.pagination-button:disabled {
+  background-color: #93c5fd;
+  cursor: not-allowed;
+}
+
+.pagination-info {
+  font-weight: 500;
+  font-size: 1rem;
+  color: #374151;
+}
+
+/* ====== Loading / Error / Empty ====== */
+.loading-text {
+  text-align: center;
+  font-size: 1.1rem;
+  margin-top: 20px;
+  color: #2563eb;
+  animation: pulse 1.5s infinite ease-in-out;
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 0.5; }
+  50% { opacity: 1; }
+}
+
+.error-text {
+  text-align: center;
+  color: #dc2626;
+  font-weight: 500;
+  margin-top: 20px;
+}
+
+.empty-state {
+  text-align: center;
+  margin-top: 30px;
+  color: #6b7280;
+  font-size: 1rem;
+}
